@@ -1,0 +1,16 @@
+package Day1;
+import java.util.*;
+
+public class Mul5 {
+    public static void main(String[] args) {
+        //Scanner sc = new Scanner(System.in);
+        int lcm = 35;
+        for (int i=1; i<=5; i++){
+            System.out.println(lcm*i);
+
+        }
+
+    }
+}
+
+
